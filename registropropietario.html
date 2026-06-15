@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CasaNube - Propietario</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container text-center">
+
+        <h1 id="hostLogo" class="logo display-4 mb-4">
+            CasaNube
+        </h1>
+
+        <!-- PANTALLA INICIAL -->
+        <div id="hostPromo">
+
+            <h2 id="hostTitle" class="fw-bold mb-3">
+                Comparte tu espacio con CasaNube
+            </h2>
+
+            <p id="hostDescription" class="register-text mb-4">
+                Convierte tu hogar en una fuente de ingresos.
+                Publica propiedades y recibe huéspedes.
+            </p>
+
+            <div id="hostButtons">
+                <button id="btnHostRegister" class="register-btn me-2">
+                    Convertirme en anfitrión
+                </button>
+
+                <button id="btn-irLogin" class="btn register-btn" onclick="irLogin()">
+                    Ya tengo cuenta
+                </button>
+            </div>
+
+        </div>
+
+        <!-- FORMULARIO -->
+        <div id="hostFormContainer" class="d-none mt-5">
+
+            <button id="btnBackPromo" class="back-btn">
+                ← Volver
+            </button>
+
+            <h2 class="fw-bold mb-4">
+                Crear cuenta de anfitrión
+            </h2>
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+                    <input type="text" id="pro_nombre" class="form-control custom-input" placeholder="Nombre">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <input type="text" id="pro_apellido" class="form-control custom-input" placeholder="Apellido">
+                </div>
+
+            </div>
+
+            <div class="mb-3">
+                <input type="email" id="pro_email" class="form-control custom-input" placeholder="Correo electrónico">
+            </div>
+
+            <div class="mb-3">
+                <input type="tel" id="pro_telefono" class="form-control custom-input" placeholder="Teléfono">
+            </div>
+
+            <div class="mb-3">
+                <input type="number" id="pro_edad" class="form-control custom-input" placeholder="Edad">
+            </div>
+
+            <div class="mb-3">
+                <input type="password" id="password" class="form-control custom-input" placeholder="Contraseña"
+                    onkeyup="mostrarFormulario()">
+            </div>
+
+            <div class="mb-3">
+                <input type="password" id="confirmPassword" class="form-control custom-input"
+                    placeholder="Confirmar contraseña" onkeyup="mostrarFormulario()">
+            </div>
+
+            <div class="form-check text-start mb-4">
+                <input class="form-check-input" type="checkbox" id="terms" onchange="mostrarFormulario()">
+
+                <label class="form-check-label" for="terms">
+                    Acepto los términos y condiciones
+                </label>
+            </div>
+
+            <button id="registerBtn" class="register-btn" disabled>
+                Crear cuenta
+            </button>
+
+        </div>
+
+    </div>
+
+    <footer class="footer mt-4">
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="col-md-4">
+                        <h4>CasaNube</h4>
+                        <p>
+                            Encuentra alojamientos cómodos y seguros
+                            para tus viajes.
+                        </p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h5>Enlaces</h5>
+
+                        <ul class="footer-links">
+                            <li><a href="#">Inicio</a></li>
+                            <li><a href="#">Alojamientos</a></li>
+                            <li><a href="#">Reservas</a></li>
+                            <li><a href="#">Contacto</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h5>Síguenos</h5>
+
+                        <div class="social-footer">
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-x-twitter"></i>
+                        </div>
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <p class="copyright">
+                    © 2026 CasaNube. Todos los derechos reservados.
+                </p>
+
+            </div>
+        </footer>
+
+    <script src="JS/JavaScript.js"></script>
+</body>
+
+</html>

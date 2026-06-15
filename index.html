@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CasaNube - Iniciar Sesión</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-fluid vh-100">
+        <div class="row h-100">
+
+            <!-- Lado izquierdo -->
+            <div class="col-lg-6 login-section d-flex flex-column justify-content-center align-items-center">
+
+                <h1 class="logo mb-4">CASANUBE</h1>
+
+                <h2 class="mb-4">Iniciar sesión</h2>
+
+                <div class="social-buttons mb-3">
+                    <button class="btn social-btn">
+                        <i class="fab fa-google"></i>
+                    </button>
+
+                    <button class="btn social-btn">
+                        <i class="fab fa-apple"></i>
+                    </button>
+
+                    <button class="btn social-btn">
+                        <i class="fab fa-facebook-f"></i>
+                    </button>
+                </div>
+
+                <p>O usa tu email</p>
+
+                <div class="profile-icon mb-4">
+                    <i class="fas fa-user"></i>
+                </div>
+
+                <form class="w-75">
+
+                    <div class="mb-3">
+                        <input type="email" class="form-control custom-input" placeholder="Email o Usuario">
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="password" class="form-control custom-input" placeholder="Contraseña">
+                    </div>
+
+                    <div class="text-center mb-4">
+                        <a href="#" class="forgot-link">
+                            ¿Olvidó su contraseña?
+                        </a>
+                    </div>
+
+                    <div class="text-center">
+                        <button type="submit" class="btn login-btn">
+                            Iniciar Sesión
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+
+            <!-- Lado derecho -->
+            <div
+                class="col-lg-6 register-section d-flex flex-column justify-content-center align-items-center text-center">
+
+                <h1 class="mb-4">¿No tienes cuenta?</h1>
+
+                <p class="register-text">
+                    No te preocupes, tenemos espacio para que te registres.
+                </p>
+
+                <p class="register-text">
+                    ¡¡Crea tu cuenta ahora!!
+                </p>
+
+                <button class="btn register-btn mt-4" onclick="irRegistro()">
+                    Registrar
+                </button>
+
+            </div>
+
+        </div>
+
+        <footer class="footer">
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="col-md-4">
+                        <h4>CasaNube</h4>
+                        <p>
+                            Encuentra alojamientos cómodos y seguros
+                            para tus viajes.
+                        </p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h5>Enlaces</h5>
+
+                        <ul class="footer-links">
+                            <li><a href="#">Inicio</a></li>
+                            <li><a href="#">Alojamientos</a></li>
+                            <li><a href="#">Reservas</a></li>
+                            <li><a href="#">Contacto</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h5>Síguenos</h5>
+
+                        <div class="social-footer">
+                            <i class="fab fa-facebook-f"></i>
+                            <i class="fab fa-instagram"></i>
+                            <i class="fab fa-x-twitter"></i>
+                        </div>
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <p class="copyright">
+                    © 2026 CasaNube. Todos los derechos reservados.
+                </p>
+
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <!-- JS propio -->
+    <script src="JS/JavaScript.js"></script>
+
+</body>
+
+</html>
